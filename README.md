@@ -2,7 +2,8 @@
 
 Estudante de **Engenharia de Software na UVV**. Gosto de levar IA para dentro de sistemas de verdade, de escrever testes e de deixar o meu Linux do jeito que eu quero.
 
-🌐 **Portfólio:** [almonfr3y.github.io](https://almonfr3y.github.io)
+🌐 **Portfólio:** [almonfr3y.github.io](https://almonfr3y.github.io)  
+📫 **E-mail:** [miguelalmonfrey@gmail.com](mailto:miguelalmonfrey@gmail.com)
 
 ### 🛠️ Com o que eu trabalho
 
