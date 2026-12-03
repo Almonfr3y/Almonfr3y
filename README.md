@@ -27,4 +27,4 @@ Estudante de **Engenharia de Software na UVV**. Gosto de levar IA para dentro de
 
 ### 🎮 Projetos menores
 
-[hexforge](https://github.com/Almonfr3y/hexforge) (builds de League of Legends) · [Miguello](https://almonfr3y.github.io/Miguello/) (Kanban) · [gemini-chat](https://almonfr3y.github.io/gemini-chat/) · [estruturas-de-dados-c](https://github.com/Almonfr3y/estruturas-de-dados-c) · [tema-frutiger-aero](https://github.com/Almonfr3y/tema-frutiger-aero)
+[Miguello](https://almonfr3y.github.io/Miguello/) (Kanban) · [gemini-chat](https://almonfr3y.github.io/gemini-chat/) · [estruturas-de-dados-c](https://github.com/Almonfr3y/estruturas-de-dados-c) · [tema-frutiger-aero](https://github.com/Almonfr3y/tema-frutiger-aero)
